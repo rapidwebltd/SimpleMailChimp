@@ -77,4 +77,5 @@ Available parameters can be found on the MailChimp API documentation page (under
 http://developer.mailchimp.com/documentation/mailchimp/reference/lists/members/#read-get_lists_list_id_members. 
 
 Note that this function returns all members of a list regardless of whether they are subscribed or not.
+> **Archived package:** This wrapper targets an old Mailchimp client and is no longer maintained. Migrate to Mailchimp's current Marketing API using its official PHP client or another actively maintained client; there is no supported drop-in replacement.
 
